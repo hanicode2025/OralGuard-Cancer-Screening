@@ -61,14 +61,19 @@ python "oral cancer screening.py"
 
 ---
 
-##  Results
+## Results
 
-| Metric | Score |
-| --- | --- |
-| **Accuracy** | `[e.g., 94.2%]` |
-| **Precision** | `[e.g., 93.8%]` |
-| **Recall** | `[e.g., 95.0%]` |
-| **F1-Score** | `[e.g., 94.4%]` |
+Evaluated using **5-fold cross-validation** (92 total samples: 44 non-cancer, 48 cancer). The trained model was exported to `model.pkl`.
+
+- **ROC-AUC:** `0.77`
+- **Accuracy:** `0.70` (70%)
+
+| Class / Metric | Precision | Recall | F1-Score | Support |
+| :--- | :---: | :---: | :---: | :---: |
+| **Non-Cancer** | `0.72` | `0.59` | `0.65` | `44` |
+| **Cancer** | `0.68` | `0.79` | `0.73` | `48` |
+| **Macro Avg** | `0.70` | `0.69` | `0.69` | `92` |
+| **Weighted Avg** | `0.70` | `0.70` | `0.69` | `92` |
 
 ---
 
