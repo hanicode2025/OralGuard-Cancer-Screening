@@ -1,5 +1,3 @@
-Here is a ready-to-use `README.md` tailored to your [OralGuard-Cancer-Screening](https://github.com/hanicode2025/OralGuard-Cancer-Screening) repository. You can copy this directly into GitHub's **Add a README** editor and fill in the bracketed placeholders (`[...]`) with your specific model and dataset details.
-
 ```markdown
 # OralGuard-Cancer-Screening
 
